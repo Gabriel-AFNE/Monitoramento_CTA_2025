@@ -1,0 +1,78 @@
+/* Impressão em A4 paisagem (botão "Imprimir página"). */
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+  body {
+    background: white;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .headerin,
+  main,
+  .navin,
+  footer > div {
+    width: 100%;
+  }
+  .heading h1 {
+    font-size: 25px;
+  }
+  .headerin {
+    min-height: 62px;
+  }
+  .brand img {
+    width: 105px;
+  }
+  .navwrap,
+  .filters,
+  .textlink[data-action="detail"],
+  .printbtn {
+    display: none;
+  }
+  main {
+    padding-top: 8px;
+  }
+  .kpi {
+    min-height: 75px;
+  }
+  .kpi strong {
+    font-size: 23px;
+  }
+  .card,
+  .kpis,
+  .band,
+  details.audit,
+  .auditrow {
+    break-inside: avoid;
+  }
+  .chartgrid,
+  .twocol {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tablebox {
+    overflow: visible;
+  }
+  .matrix {
+    min-width: 0;
+  }
+  .matrix th:first-child,
+  .matrix td:first-child {
+    position: static;
+    min-width: 100px;
+  }
+  .matrixval {
+    min-width: 0;
+  }
+  .card {
+    box-shadow: none;
+  }
+  .kpis {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}

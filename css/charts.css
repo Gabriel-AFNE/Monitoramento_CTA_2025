@@ -1,0 +1,28 @@
+/* Gráficos SVG gerados em js/charts/. */
+
+svg.chart {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+svg.chart text {
+  font: 12px var(--sans);
+  fill: var(--muted);
+}
+svg.chart .x {
+  font-weight: 600;
+  fill: #365743;
+}
+svg.chart .grid {
+  stroke: #dce9df;
+  stroke-width: 1;
+}
+svg.chart .point {
+  fill: var(--green);
+  stroke: white;
+  stroke-width: 1.3;
+}
+svg.chart .focusable {
+  cursor: help;
+}

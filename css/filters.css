@@ -1,0 +1,43 @@
+/* Barra de filtros (Período, Linha de serviço, Indicador, Competência). */
+
+.filters {
+  padding: 11px 16px;
+  display: flex;
+  gap: 15px 24px;
+  align-items: center;
+  flex-wrap: wrap;
+  background: white;
+  border: 3px solid var(--green);
+  border-radius: 5px;
+  margin-bottom: 17px;
+}
+.filters h2 {
+  font: 700 24px/1 var(--cond);
+  margin: 2px 7px 2px 0;
+  color: var(--green);
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-width: 100%;
+}
+.field span {
+  font: 600 12px var(--cond);
+  letter-spacing: 0.055em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.field select {
+  border: 1px solid #a6cdb2;
+  border-radius: 4px;
+  background: var(--mint);
+  padding: 7px 26px 7px 9px;
+  min-width: 160px;
+  max-width: 370px;
+  font-size: 14px;
+  box-shadow: 0 1px 2px #294c3520;
+}
+.field select option {
+  font: 12px var(--sans);
+}

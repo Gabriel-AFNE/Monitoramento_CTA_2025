@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Monitoramento da CTA 2025 | AFNE</title>
+    <link
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/filters.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/charts.css" />
+    <link rel="stylesheet" href="css/tables.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/print.css" />
+  </head>
+  <body>
+    <header>
+      <div class="headerin">
+        <div class="heading">
+          <p>INFORMAÇÃO EM SAÚDE AFNE</p>
+          <h1>Monitoramento da CTA</h1>
+        </div>
+        <div class="brand">
+          <img
+            alt="Nova Esperança – Associação Filantrópica"
+            src="assets/img/logo-nova-esperanca.png"
+          />
+        </div>
+      </div>
+    </header>
+    <div class="navwrap">
+      <nav class="navin" aria-label="Páginas do painel">
+        <button data-page="summary" aria-current="page">Síntese</button>
+        <button data-page="production">Produção</button>
+        <button data-page="quality">Qualidade</button>
+        <button data-page="finance">Descontos</button>
+        <button class="printbtn" id="printbtn">Imprimir página</button>
+      </nav>
+    </div>
+    <main>
+      <section class="filters" aria-label="Filtros">
+        <h2>FILTROS</h2>
+        <label class="field">
+          <span>Período</span>
+          <select id="period">
+            <option value="year">2025 completo</option>
+            <option value="s1">1º semestre de 2025</option>
+            <option value="s2">2º semestre de 2025</option>
+            <option value="1">1º trimestre de 2025</option>
+            <option value="2">2º trimestre de 2025</option>
+            <option value="3">3º trimestre de 2025</option>
+            <option value="4">4º trimestre de 2025</option>
+          </select>
+        </label>
+        <label class="field" id="servicefield" hidden>
+          <span>Linha de serviço</span>
+          <select id="service"></select>
+        </label>
+        <label class="field" id="indicatorfield" hidden>
+          <span>Indicador</span>
+          <select id="indicator"></select>
+        </label>
+        <label class="field" id="monthfield" hidden>
+          <span>Competência</span>
+          <select id="month"></select>
+        </label>
+      </section>
+      <div id="report">
+        <noscript><p>Este painel precisa de JavaScript para exibir os dados.</p></noscript>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <span>Associação Filantrópica Nova Esperança</span>
+        <span>CTA · 1º ao 4º trimestre de 2025</span>
+      </div>
+    </footer>
+
+    <!-- Base de dados (uma tabela por arquivo) -->
+    <script src="data/summary.js"></script>
+    <script src="data/services.js"></script>
+    <script src="data/quality.js"></script>
+    <script src="data/months.js"></script>
+    <script src="data/audit.js"></script>
+
+    <!-- Núcleo e utilitários -->
+    <script src="js/config.js"></script>
+    <script src="js/utils/format.js"></script>
+    <script src="js/utils/period.js"></script>
+
+    <!-- Componentes de interface e gráficos -->
+    <script src="js/ui/components.js"></script>
+    <script src="js/ui/legends.js"></script>
+    <script src="js/ui/notes.js"></script>
+    <script src="js/charts/svg.js"></script>
+    <script src="js/charts/finance-chart.js"></script>
+    <script src="js/charts/service-chart.js"></script>
+    <script src="js/charts/quality-chart.js"></script>
+
+    <!-- Telas -->
+    <script src="js/views/summary.js"></script>
+    <script src="js/views/production.js"></script>
+    <script src="js/views/quality.js"></script>
+    <script src="js/views/finance.js"></script>
+
+    <!-- Relatório e controlador da página -->
+    <script src="js/report.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

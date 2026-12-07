@@ -1,0 +1,42 @@
+/* Reset e estilos globais: box-sizing, corpo da página, botões, foco de teclado e utilitários. */
+
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  font-family: var(--sans);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.45;
+}
+button,
+select {
+  font-family: var(--sans);
+  color: var(--ink);
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+a:focus-visible,
+svg [tabindex]:focus {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

@@ -1,0 +1,98 @@
+/* Estrutura da página: cabeçalho, marca, navegação principal, área principal e rodapé. */
+
+header {
+  background: var(--green);
+  color: white;
+  border-bottom: 5px solid var(--moss);
+}
+.headerin,
+main,
+.navin,
+footer > div {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+}
+.headerin {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  min-height: 94px;
+}
+.heading {
+  align-self: center;
+  padding: 11px 12px 12px 0;
+}
+.heading p {
+  margin: 0 0 1px;
+  font: 600 16px var(--cond);
+  letter-spacing: 0.04em;
+}
+.heading h1 {
+  margin: 0;
+  font: 700 32px/1.17 var(--cond);
+}
+.brand {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  background: #fff;
+  padding: 7px 16px;
+  margin: 0 10px 0 15px;
+}
+.brand img {
+  width: 145px;
+  height: auto;
+  display: block;
+}
+.navwrap {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.navin {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 0;
+  flex-wrap: wrap;
+}
+.navin button,
+.secondary {
+  border: 1px solid #c3cec5;
+  background: var(--grey);
+  border-radius: 5px;
+  font-size: 16px;
+  line-height: 1;
+  padding: 9px 16px;
+  box-shadow: 0 1px 2px #18332420;
+}
+.navin button[aria-current="page"] {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+.navin button:hover,
+.secondary:hover {
+  filter: brightness(0.95);
+}
+.navin .printbtn {
+  margin-left: auto;
+  background: #fff;
+  padding: 8px 13px;
+  font-size: 13px;
+}
+main {
+  padding: 18px 0 32px;
+}
+footer {
+  border-top: 1px solid var(--line);
+  background: white;
+  color: var(--muted);
+  font: 12px var(--sans);
+}
+footer > div {
+  padding: 14px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}

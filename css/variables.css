@@ -1,0 +1,18 @@
+/* Variáveis de design (cores e famílias tipográficas) usadas em todo o painel. */
+
+:root {
+  --green: #268146;
+  --moss: #6cbd87;
+  --mint: #c8e9d3;
+  --tint: #edf6ef;
+  --ink: #1a3326;
+  --grey: #e0e0e0;
+  --line: #d2e3d8;
+  --muted: #496454;
+  --red: #86302b;
+  --rose: #c05d57;
+  --blush: #f4c7c3;
+  --paper: #f6f9f6;
+  --cond: "Roboto Condensed", "AFNE Condensed Fallback", "Roboto", sans-serif;
+  --sans: "Roboto", "AFNE Roboto", Arial, sans-serif;
+}

@@ -1,0 +1,117 @@
+/* Ajustes para telas largas (>=1500px), tablets (<=980px) e celulares (<=680px). */
+
+@media (min-width: 1500px) {
+  .headerin,
+  main,
+  .navin,
+  footer > div {
+    width: min(1440px, calc(100% - 90px));
+  }
+}
+@media (max-width: 980px) {
+  .headerin,
+  main,
+  .navin,
+  footer > div {
+    width: calc(100% - 32px);
+  }
+  .twocol {
+    grid-template-columns: 1fr;
+  }
+  .kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .chartgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .field select {
+    min-width: 120px;
+  }
+  .filters {
+    gap: 12px;
+  }
+}
+@media (max-width: 680px) {
+  .headerin,
+  main,
+  .navin,
+  footer > div {
+    width: calc(100% - 20px);
+  }
+  .heading h1 {
+    font-size: 27px;
+  }
+  .heading p {
+    font-size: 13px;
+  }
+  .brand {
+    padding: 3px 6px;
+    margin-right: 0;
+  }
+  .brand img {
+    width: 97px;
+  }
+  .navin {
+    gap: 5px;
+    padding: 8px 0;
+  }
+  .navin button,
+  .secondary {
+    font-size: 14px;
+    padding: 8px;
+  }
+  .navin .printbtn {
+    display: none;
+  }
+  .filters {
+    padding: 8px 10px;
+  }
+  .filters h2 {
+    font-size: 20px;
+  }
+  .filters .field {
+    flex: 1 1 155px;
+  }
+  .field select {
+    width: 100%;
+    max-width: 100%;
+  }
+  .screen-title {
+    align-items: start;
+  }
+  .screen-title h2 {
+    font-size: 24px;
+  }
+  .kpis {
+    gap: 8px;
+  }
+  .kpi {
+    padding: 10px;
+    min-height: 94px;
+  }
+  .kpi strong {
+    font-size: 23px;
+  }
+  .chartgrid,
+  .twocol {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 12px 10px;
+  }
+  .period-caption {
+    text-align: right;
+  }
+  .matrix td:first-child,
+  .matrix th:first-child {
+    min-width: 130px;
+    max-width: 145px;
+  }
+  .tablebox td,
+  .tablebox th {
+    padding: 6px;
+  }
+  .band {
+    font-size: 18px;
+  }
+}

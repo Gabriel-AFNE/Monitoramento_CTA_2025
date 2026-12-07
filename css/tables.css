@@ -1,0 +1,105 @@
+/* Tabelas, matriz de indicadores por competência e estados de desempenho (atingiu / abaixo / sem resultado). */
+
+.tablebox {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.card.tight {
+  padding: 0;
+  overflow: hidden;
+}
+.tight .sub {
+  padding: 0 14px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font: 12px/1.4 var(--sans);
+}
+th {
+  text-align: left;
+  background: #e5f1e7;
+  color: #264a32;
+  font: 700 14px/1.26 var(--cond);
+  padding: 9px 10px;
+  border-bottom: 1px solid #afcab7;
+  vertical-align: bottom;
+}
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+tbody tr:nth-child(even) {
+  background: #f1f8f2;
+}
+.num,
+td.money {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.numhead {
+  text-align: right;
+}
+.money {
+  font-family: var(--cond);
+  font-size: 14px;
+}
+.matrix {
+  min-width: 900px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.matrix th:first-child,
+.matrix td:first-child {
+  position: sticky;
+  left: 0;
+  min-width: 190px;
+  max-width: 235px;
+  background: #fff;
+  z-index: 1;
+  box-shadow: 1px 0 var(--line);
+  white-space: normal;
+}
+.matrix th:first-child {
+  background: #e5f1e7;
+}
+.matrix td,
+.matrix th:not(:first-child) {
+  text-align: center;
+  padding: 6px 5px;
+}
+.matrix td:first-child {
+  text-align: left;
+  padding: 6px 9px;
+}
+.matrix td button {
+  font-size: 12px;
+}
+.hit {
+  background: var(--mint);
+  color: #214930;
+}
+.miss {
+  background: var(--blush);
+  color: #682925;
+}
+.nores {
+  background: #e7ebe8;
+  color: #4f5951;
+}
+.empty {
+  color: #617768;
+}
+.matrixval {
+  display: inline-block;
+  min-width: 48px;
+  padding: 4px 3px;
+  border-radius: 3px;
+  font-variant-numeric: tabular-nums;
+}
